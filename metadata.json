@@ -1,0 +1,6 @@
+{
+  "name": "CampusVoice",
+  "description": "Anonymous Student Complaint & Academic Feedback Portal with secure tracking, administrator analytics dashboard, and AI-assisted guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

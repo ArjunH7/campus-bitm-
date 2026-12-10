@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">CampusVoice</string>
+    <string name="portal_subtitle">Smart Campus Navigation &amp; Anonymous Feedback Portal</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_map">Map</string>
+    <string name="nav_campus">Campus</string>
+    <string name="nav_safety">Safety</string>
+    <string name="nav_portal">Feedback</string>
+    <string name="nav_submit">Report</string>
+    <string name="nav_track">Track</string>
+    <string name="nav_admin">Admin</string>
+    <string name="cd_toggle_theme">Toggle dark or light theme</string>
+    <string name="cd_ai_assistant">Open AI Student Assistant</string>
+    <string name="cd_hero_banner">University campus academic courtyard banner</string>
+    <string name="cd_privacy_shield">Privacy and anonymity protection emblem</string>
+    <string name="cd_portal_logo">CampusVoice institutional emblem</string>
+    <string name="cd_copy_tracking_code">Copy tracking code</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_switch_role">Switch user role</string>
+    <string name="ai_firebase_notice">AI features require Firebase AI Logic. Currently displaying sample preview responses.</string>
+</resources>
